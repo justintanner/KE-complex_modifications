@@ -11,7 +11,7 @@ function main() {
 
         rules: [
           {
-            description: 'Emacs Emulation in all apps without emacs keybindings (v1.2)',
+            description: 'Emacs Emulation in all apps without emacs keybindings (v1.3)',
             manipulators: manipulators(),
           },
         ],
@@ -39,9 +39,10 @@ function unlessApp() {
 }
 
 function unlessEmacs() {
+  const cursor = ['com.todesktop.230313mzl4w4u9'];
   return {
     type: 'frontmost_application_unless',
-    bundle_identifiers: [].concat(karabiner.bundleIdentifiers.emacsKeyBindingsException, karabiner.bundleIdentifiers.jetbrainsIDE),
+    bundle_identifiers: [].concat(karabiner.bundleIdentifiers.emacsKeyBindingsException, karabiner.bundleIdentifiers.jetbrainsIDE, cursor),
   };
 }
 
@@ -110,7 +111,8 @@ function manipulators() {
     // --- Comment to prevent line combination by Prettier ---
     cx(),
     controlKeys(),
-    optionKeys()
+    optionKeys(),
+    superKeys()
   )
 }
 
@@ -255,6 +257,13 @@ function cx() {
       from: {key_code: '8', modifiers: withCtrlOrCapsLock()},
       to: [{key_code: '8', modifiers: ['option', 'shift']}],
       conditions: [ifCxActive(), unlessEmacs(), ifFirefox()],
+    },
+    // Trigger Gridify in Chrome
+    {
+      type: 'basic',
+      from: {key_code: '0', modifiers: withCtrlOrCapsLock()},
+      to: [{key_code: '0', modifiers: ['option', 'shift']}],
+      conditions: [ifCxActive(), ifBrowser()],
     },
     // Ignore other unassigned C-x shortcuts
     {
@@ -464,7 +473,7 @@ function controlKeys() {
         modifiers: withCtrlOrCapsLock(),
       },
       to: [{key_code: 'v', modifiers: 'command'}],
-      conditions: [unlessEmacs(), unlessTerminal()],
+      conditions: [unlessEmacs()],
     },
     {
       type: 'basic',
@@ -472,11 +481,8 @@ function controlKeys() {
         key_code: 'y',
         modifiers: withCtrlOrCapsLock(),
       },
-      to: [
-        {key_code: 'v', modifiers: 'command'},
-        {key_code: 'y', modifiers: 'command'}, // Terminal pass-through
-      ],
-      conditions: [unlessEmacs(), ifTerminal()],
+      to: [{key_code: 'v', modifiers: 'command'}],
+      conditions: [ifTerminal()],
     },
     {
       type: 'basic',
@@ -577,6 +583,33 @@ function optionKeys() {
       from: {key_code: 'delete_or_backspace', modifiers: {mandatory: ['option'], optional: ['any']}},
       to: [{key_code: 'z', modifiers: ['command']}],
       conditions: [unlessEmacs()],
+    },
+  ]
+}
+
+function superKeys() {
+  // Disabling Super+W, Super+H because I accidentally hit them when running Alt+W to copy.
+  return [
+    {
+      type: 'basic',
+      from: {key_code: 'w', modifiers: {mandatory: ['command']}},
+      to: [{ key_code: 'vk_none' }],
+    },
+    {
+      type: 'basic',
+      from: {key_code: 'h', modifiers: {mandatory: ['command']}},
+      to: [{ key_code: 'vk_none' }],
+    },
+    // Move window to workspace 1
+    {
+      type: 'basic',
+      from: {key_code: '1', modifiers: {mandatory: ['command', 'shift']}},
+      to: [{ key_code: '1', modifiers: ['control', 'option', 'command'] }]
+    },
+    {
+      type: 'basic',
+      from: {key_code: '2', modifiers: {mandatory: ['command', 'shift']}},
+      to: [{ key_code: '2', modifiers: ['control', 'option', 'command'] }]
     },
   ]
 }

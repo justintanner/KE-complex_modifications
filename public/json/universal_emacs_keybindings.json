@@ -5,7 +5,7 @@
   ],
   "rules": [
     {
-      "description": "Emacs Emulation in all apps without emacs keybindings (v1.2)",
+      "description": "Emacs Emulation in all apps without emacs keybindings (v1.3)",
       "manipulators": [
         {
           "type": "basic",
@@ -82,7 +82,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -161,7 +162,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -241,7 +243,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -328,7 +331,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -511,7 +515,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -603,7 +608,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -682,7 +688,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -761,7 +768,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -840,7 +848,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -920,7 +929,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -999,7 +1009,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -1091,7 +1102,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -1170,7 +1182,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -1249,7 +1262,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -1328,7 +1342,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -1421,7 +1436,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -1507,7 +1523,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -1593,7 +1610,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -1679,7 +1697,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -1765,7 +1784,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -1851,13 +1871,57 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
               "type": "frontmost_application_if",
               "bundle_identifiers": [
                 "^org\\.mozilla\\.firefox$"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "0",
+            "modifiers": {
+              "mandatory": [
+                "control"
+              ],
+              "optional": [
+                "caps_lock"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "0",
+              "modifiers": [
+                "option",
+                "shift"
+              ]
+            }
+          ],
+          "conditions": [
+            {
+              "type": "variable_if",
+              "name": "C-x",
+              "value": 1
+            },
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": [
+                "^org\\.mozilla\\.firefox$",
+                "^org\\.mozilla\\.firefoxdeveloperedition$",
+                "^org\\.mozilla\\.nightly$",
+                "^com\\.microsoft\\.Edge",
+                "^com\\.microsoft\\.edgemac",
+                "^com\\.google\\.Chrome$",
+                "^com\\.brave\\.Browser$",
+                "^com\\.apple\\.Safari$"
               ]
             }
           ]
@@ -1967,7 +2031,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2053,7 +2118,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2134,7 +2200,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2214,7 +2281,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2295,7 +2363,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2372,7 +2441,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2458,7 +2528,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2539,7 +2610,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2619,7 +2691,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2700,7 +2773,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2778,7 +2852,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -2858,7 +2933,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -2952,7 +3028,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -3042,7 +3119,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -3135,7 +3213,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -3228,7 +3307,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -3322,7 +3402,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -3412,7 +3493,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -3505,7 +3587,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             },
             {
@@ -3590,7 +3673,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -3662,7 +3746,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -3745,7 +3830,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -3823,7 +3909,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -3909,7 +3996,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -3981,19 +4069,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
-              ]
-            },
-            {
-              "type": "frontmost_application_unless",
-              "bundle_identifiers": [
-                "^com\\.apple\\.Terminal$",
-                "^com\\.googlecode\\.iterm2$",
-                "^co\\.zeit\\.hyperterm$",
-                "^co\\.zeit\\.hyper$",
-                "^io\\.alacritty$",
-                "^org\\.alacritty$",
-                "^net\\.kovidgoyal\\.kitty$"
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4015,63 +4092,9 @@
             {
               "key_code": "v",
               "modifiers": "command"
-            },
-            {
-              "key_code": "y",
-              "modifiers": "command"
             }
           ],
           "conditions": [
-            {
-              "type": "frontmost_application_unless",
-              "bundle_identifiers": [
-                "^org\\.gnu\\.Emacs$",
-                "^org\\.gnu\\.AquamacsEmacs$",
-                "^org\\.gnu\\.Aquamacs$",
-                "^org\\.pqrs\\.unknownapp\\.conkeror$",
-                "^com\\.microsoft\\.rdc$",
-                "^com\\.microsoft\\.rdc\\.",
-                "^net\\.sf\\.cord$",
-                "^com\\.thinomenon\\.RemoteDesktopConnection$",
-                "^com\\.itap-mobile\\.qmote$",
-                "^com\\.nulana\\.remotixmac$",
-                "^com\\.p5sys\\.jump\\.mac\\.viewer$",
-                "^com\\.p5sys\\.jump\\.mac\\.viewer\\.",
-                "^com\\.teamviewer\\.TeamViewer$",
-                "^com\\.vmware\\.horizon$",
-                "^com\\.2X\\.Client\\.Mac$",
-                "^com\\.OpenText\\.Exceed-TurboX-Client$",
-                "^com\\.realvnc\\.vncviewer$",
-                "^com\\.citrix\\.receiver\\.icaviewer",
-                "^com\\.apple\\.Terminal$",
-                "^com\\.googlecode\\.iterm2$",
-                "^co\\.zeit\\.hyperterm$",
-                "^co\\.zeit\\.hyper$",
-                "^io\\.alacritty$",
-                "^org\\.alacritty$",
-                "^net\\.kovidgoyal\\.kitty$",
-                "^org\\.vim\\.",
-                "^com\\.qvacua\\.VimR$",
-                "^com\\.vmware\\.fusion$",
-                "^com\\.vmware\\.horizon$",
-                "^com\\.vmware\\.view$",
-                "^com\\.parallels\\.desktop$",
-                "^com\\.parallels\\.vm$",
-                "^com\\.parallels\\.desktop\\.console$",
-                "^org\\.virtualbox\\.app\\.VirtualBoxVM$",
-                "^com\\.citrix\\.XenAppViewer$",
-                "^com\\.vmware\\.proxyApp\\.",
-                "^com\\.parallels\\.winapp\\.",
-                "^com\\.utmapp\\.UTM$",
-                "^org\\.x\\.X11$",
-                "^com\\.apple\\.x11$",
-                "^org\\.macosforge\\.xquartz\\.X11$",
-                "^org\\.macports\\.X11$",
-                "^com\\.sublimetext\\.",
-                "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
-              ]
-            },
             {
               "type": "frontmost_application_if",
               "bundle_identifiers": [
@@ -4153,7 +4176,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4233,7 +4257,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4313,7 +4338,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4388,7 +4414,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4462,7 +4489,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4536,7 +4564,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4607,7 +4636,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4687,7 +4717,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4756,7 +4787,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4825,7 +4857,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4899,7 +4932,8 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
               ]
             }
           ]
@@ -4973,7 +5007,84 @@
                 "^org\\.macports\\.X11$",
                 "^com\\.sublimetext\\.",
                 "^com\\.microsoft\\.VSCode$",
-                "^com\\.jetbrains\\."
+                "^com\\.jetbrains\\.",
+                "com.todesktop.230313mzl4w4u9"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "w",
+            "modifiers": {
+              "mandatory": [
+                "command"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "vk_none"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "h",
+            "modifiers": {
+              "mandatory": [
+                "command"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "vk_none"
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "1",
+            "modifiers": {
+              "mandatory": [
+                "command",
+                "shift"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "1",
+              "modifiers": [
+                "control",
+                "option",
+                "command"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "2",
+            "modifiers": {
+              "mandatory": [
+                "command",
+                "shift"
+              ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "2",
+              "modifiers": [
+                "control",
+                "option",
+                "command"
               ]
             }
           ]
